@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MD Kowsher Sorker — Portfolio</title>
+  <meta name="description" content="Marketing • Design • Web Development — I help brands grow with design, web & performance marketing.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="nav">
+        <div class="brand">
+          <div class="logo-dot"></div>
+          <div>
+            <h1 id="site-name">MD Kowsher Sorker</h1>
+            <div class="subtitle">Marketing • Design • Web Development</div>
+          </div>
+        </div>
+
+        <nav class="nav-links">
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a class="btn-primary" href="mailto:kowsherali.dpi@gmail.com">Hire me</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="hero">
+      <div class="hero-left">
+        <h2>Marketing • Design • Web Development</h2>
+        <h1>I help brands grow with design, web & performance marketing.</h1>
+        <p>I’m MD Kowsher Sorker — a results-driven digital marketer, creative designer and web developer. I build brand identities, high-converting websites and ad campaigns that bring measurable growth.</p>
+
+        <div class="ctas">
+          <a class="btn-primary" href="mailto:kowsherali.dpi@gmail.com">Let's work together</a>
+          <a class="secondary" href="#work">See my work</a>
+        </div>
+
+        <div class="contact-info">
+          <strong>Contact:</strong> kowsherali.dpi@gmail.com · +8801786704094
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait">
+          <img src="assets/portrait.png" alt="MD Kowsher Sorker">
+          <div class="glow-ring"></div>
+        </div>
+      </div>
+    </main>
+
+    <section id="about">
+      <h3>About</h3>
+      <p>I’m a passionate digital marketer and designer from Bangladesh. I help businesses build strong brands and modern websites that drive real results — from logo design to full website builds and performance ad campaigns.</p>
+    </section>
+
+    <section id="skills">
+      <h3>Skills</h3>
+      <div class="skills-list">
+        <span class="skill">Logo & Banner Design</span>
+        <span class="skill">Facebook & Instagram Ads</span>
+        <span class="skill">Website Development</span>
+        <span class="skill">SEO & Traffic Generation</span>
+        <span class="skill">Digital Strategy</span>
+      </div>
+    </section>
+
+    <section id="work">
+      <h3>Portfolio</h3>
+      <div class="grid">
+        <div class="work"><img src="assets/project1.jpg" alt=""><div class="overlay">Logo — Ayaan Shop</div></div>
+        <div class="work"><img src="assets/project2.jpg" alt=""><div class="overlay">E-commerce — Jannat Online Shop</div></div>
+        <div class="work"><img src="assets/project3.jpg" alt=""><div class="overlay">Facebook Ads Campaign</div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <form id="contactForm" onsubmit="handleSubmit(event)">
+        <input type="text" id="name" placeholder="Your name" required>
+        <input type="email" id="email" placeholder="Your email" required>
+        <textarea id="message" placeholder="Write your message..." required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+
+    <footer>
+      © <span id="year"></span> MD Kowsher Sorker · Marketing • Design • Web Development
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
